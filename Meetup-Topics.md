@@ -7,12 +7,12 @@ GPG | | hitesh | 21 Feb 2015
 
 ## Ideas
 
-Title | Details | Tentative Speaker | Date
-------|---------|---------|-----
-LibreOffice Intro | | | 
-OpenStreetMaps Intro | | |
-Wikipedia Intro | | |
-Security and Consistency in `git` | Checksums and immutability | hrj | --- |
+Title | Details | Tentative Speaker
+------|---------|---------|
+LibreOffice Intro | | |
+OpenStreetMaps Intro | | 
+Wikipedia Intro | | 
+Security and Consistency in `git` | Checksums and immutability | hrj 
 
 
 ## Past Topics
