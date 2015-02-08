@@ -3,7 +3,8 @@
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Shell Commands | | yogeshrm | 14 Feb 2015
-GPG | | Hitesh | 21 Feb 2015
+Linux Boot Process| User-level understanding of the bootup process | Abhijit | 21 Feb 2015
+GPG | | Hitesh | 28 Feb 2015
 
 ## Ideas
 
