@@ -3,7 +3,7 @@
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Shell Commands | | yogeshrm | 14 Feb 2015
-GPG | | hitesh | 21 Feb 2015
+GPG | | Hitesh | 21 Feb 2015
 
 ## Ideas
 
@@ -13,7 +13,9 @@ LibreOffice Intro | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
 Security and Consistency in `git` | Checksums and immutability | hrj 
-
+An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh
+An introduction to Bitcoin | Bitcoin is the first open source P2P money exchange system | Hitesh
+Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
 
 ## Past Topics
 
