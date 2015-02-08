@@ -9,6 +9,9 @@ GPG | | hitesh | 21 Feb 2015
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+LibreOffice Intro | | | 
+OpenStreetMaps Intro | | |
+Wikipedia Intro | | |
 Security and Consistency in `git` | Checksums and immutability | hrj | --- |
 
 
