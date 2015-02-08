@@ -7,7 +7,7 @@ GPG | | hitesh | 21 Feb 2015
 
 ## Future Ideas
 
-Title | Details | Speaker | Date
+Title | Details | Tentative Speaker | Date
 ------|---------|---------|-----
 LibreOffice Intro | | | 
 OpenStreetMaps Intro | | |
