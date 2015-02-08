@@ -1,11 +1,11 @@
-## Scheduled Topics
+## Upcoming Topics
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Shell Commands | | yogeshrm | 14 Feb 2015
 GPG | | hitesh | 21 Feb 2015
 
-## Future Ideas
+## Ideas
 
 Title | Details | Tentative Speaker | Date
 ------|---------|---------|-----
