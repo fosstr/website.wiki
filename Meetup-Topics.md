@@ -10,7 +10,7 @@ GPG | | Hitesh | 28 Feb 2015
 
 Title | Details | Tentative Speaker
 ------|---------|---------|
-Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | |gsama
+Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | |gsama|
 LibreOffice Intro | |gsama |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
