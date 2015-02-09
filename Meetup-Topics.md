@@ -17,11 +17,12 @@ Security and Consistency in `git` | Checksums and immutability | hrj
 An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh
 An introduction to Bitcoin | Bitcoin is the first open source P2P money exchange system | Hitesh
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
+Ansible | Ansible is the simplest way to automate apps and IT infrastructur | digen
+Docker | The open-source application container engine | digen
 
 ## Past Topics
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Basics of `git` and `github` | creating repo, files, changes, PRs | hrj | 7 Feb 2015 |
-
 
