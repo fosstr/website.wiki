@@ -10,7 +10,8 @@ GPG | | Hitesh | 28 Feb 2015
 
 Title | Details | Tentative Speaker
 ------|---------|---------|
-LibreOffice Intro | | |
+Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | |gsama
+LibreOffice Intro | |gsama |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
 Security and Consistency in `git` | Checksums and immutability | hrj 
