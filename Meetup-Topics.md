@@ -20,9 +20,12 @@ Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
 Ansible | Ansible is the simplest way to automate apps and IT infrastructur | digen
 Docker | The open-source application container engine | digen
 
+
+
 ## Past Topics
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Basics of `git` and `github` | creating repo, files, changes, PRs | hrj | 7 Feb 2015 |
+Introduction to Free and Open Source Software | Licenses, Examples etc | digen | 10 Jan 2015 |
 
