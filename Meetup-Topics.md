@@ -4,7 +4,7 @@ Title | Details | Speaker | Date
 ------|---------|---------|-----
 Shell Commands | | yogeshrm | 14 Feb 2015
 Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
-GPG | | Hitesh | 28 Feb 2015
+Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015
 
 ## Ideas
 
