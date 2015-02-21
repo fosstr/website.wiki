@@ -2,7 +2,6 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-Shell Commands | | yogeshrm | 14 Feb 2015
 Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015
 
@@ -27,6 +26,7 @@ OpenFlow | An open source standard for communicating between nodes in a network 
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+Shell Commands | | yogeshrm | 14 Feb 2015
 Basics of `git` and `github` | creating repo, files, changes, PRs | hrj | 7 Feb 2015 |
 Introduction to Free and Open Source Software | Licenses, Examples etc | digen | 10 Jan 2015 |
 
