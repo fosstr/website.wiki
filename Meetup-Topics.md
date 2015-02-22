@@ -3,6 +3,7 @@
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
+Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman | digen | 28th Feb 2015
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015
 
 ## Ideas
