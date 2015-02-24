@@ -2,7 +2,6 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
 Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman, configurable settings and Mailing list etiquettes.    | digen | 28th Feb 2015(Tentative: Meetup will be confirmed by 25th Feb 2015)
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015
 
@@ -28,6 +27,7 @@ ledger | Double-entry accounting system with a command-line reporting interface 
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
 Shell Commands | | yogeshrm | 14 Feb 2015
 Basics of `git` and `github` | creating repo, files, changes, PRs | hrj | 7 Feb 2015 |
 Introduction to Free and Open Source Software | Licenses, Examples etc | digen | 10 Jan 2015 |
