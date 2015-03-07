@@ -5,6 +5,7 @@ Title | Details | Speaker | Date
 1. Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman, configurable settings and Mailing list etiquettes.    | digen | 7th March 2015
 2. Hands-on introduction to github for members to suggest changes, identify errors ( semantic, programming etc )| Goal is for members to contribute to the development of fosstr.org website | digen | 7th March 2015
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015
+3. XYZ topic | Topic on XYZ | digen | 21st March 2015
 
 ## Ideas
 
