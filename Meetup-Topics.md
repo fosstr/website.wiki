@@ -2,6 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | gsama| 21st March 2015 |
 
 
 
@@ -9,7 +10,6 @@ Title | Details | Speaker | Date
 
 Title | Details | Tentative Speaker
 ------|---------|---------|
-Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | gsama|
 LibreOffice Intro | |gsama |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
