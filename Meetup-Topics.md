@@ -2,6 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | digen | 25th April 2015. 
 
 
 
@@ -12,6 +13,7 @@ Title | Details | Tentative Speaker
 LibreOffice Intro | |gsama |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
+Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | digen  
 Security and Consistency in `git` | Checksums and immutability | hrj 
 An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh
 An introduction to Bitcoin | Bitcoin is the first open source P2P money exchange system | Hitesh
