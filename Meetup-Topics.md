@@ -2,6 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
+Linux 101 | This is an open session on Linux, its basic concepts and a comprehensive guide on help with Installing Linux and running common tasks in Linux | Hitesh | 11th April 2015
 Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | digen | 25th April 2015. 
 
 
