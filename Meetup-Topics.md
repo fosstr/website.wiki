@@ -12,6 +12,7 @@ Installing and Configuring Printers in Linux | This will be a hands-on session w
 Title | Details | Tentative Speaker
 ------|---------|---------|
 LibreOffice Intro | |gsama |
+Netneutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
 Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | digen  
