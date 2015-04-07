@@ -11,14 +11,12 @@ Installing and Configuring Printers in Linux | This will be a hands-on session w
 
 Title | Details | Tentative Speaker
 ------|---------|---------|
-LibreOffice Intro | |gsama |
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
 Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | digen  
 Security and Consistency in `git` | Checksums and immutability | hrj 
 An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh
-An introduction to Bitcoin | Bitcoin is the first open source P2P money exchange system | Hitesh
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
 Ansible | Ansible is the simplest way to automate apps and IT infrastructure. | digen
 Docker | The open-source application container engine. | digen
@@ -31,6 +29,8 @@ ledger | Double-entry accounting system with a command-line reporting interface 
 
 Title | Details | Speaker | Date | Material |
 ------|---------|---------|------|----------|
+BitCoins and Cryptocurrency| A brief to BitCoins and on how cryptocurrency works. | Hitesh | 4th April 2015 |
+LibreOffice Tools | Feature comparison of LibreOffice and MS Office. Using Main Merge and Data Pivots in LibreOffice | gsama | 28th March 2015 |
 Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | gsama| 21st March 2015 |
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015 | 
 1. Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman, configurable settings and Mailing list etiquettes.    | digen | 7th March 2015
