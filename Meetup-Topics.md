@@ -11,6 +11,7 @@ An introduction to Hadoop and MapReduce | A basic introduction to the open sourc
 
 Title | Details | Tentative Speaker
 ------|---------|---------|
+WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
