@@ -12,6 +12,7 @@ An introduction to Hadoop and MapReduce | A basic introduction to the open sourc
 Title | Details | Tentative Speaker
 ------|---------|---------|
 WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
+Polymer | An introduction to the Web components implementation from Google. Will cover basics of Web Components and how polymer and Web components reduces the efforts in developing from scratch. Pre-requisites : Although not a hard requirement some basic programming or scripting knowledge in any language(html, js, php, asp, jQuery etc) | anvith3 |
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
