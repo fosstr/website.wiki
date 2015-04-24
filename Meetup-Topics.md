@@ -2,7 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | digen | 25th April 2015. 
+Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | Swapneel | 25th April 2015. 
 
 
 
@@ -16,13 +16,13 @@ Polymer | An introduction to the Web components implementation from Google. Will
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
-Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | digen  
+Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | Swapneel  
 Security and Consistency in `git` | Checksums and immutability | hrj 
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
-Ansible | Ansible is the simplest way to automate apps and IT infrastructure. | digen
-Docker | The open-source application container engine. | digen
+Ansible | Ansible is the simplest way to automate apps and IT infrastructure. | Swapneel
+Docker | The open-source application container engine. | Swapneel
 OpenFlow | An open source standard for communicating between nodes in a network in the data plane | Hitesh
-ledger | Double-entry accounting system with a command-line reporting interface | hrj?(digen)
+ledger | Double-entry accounting system with a command-line reporting interface | Swapneel
 
 
 
@@ -36,9 +36,9 @@ BitCoins and Cryptocurrency| A brief to BitCoins and on how cryptocurrency works
 LibreOffice Tools | Feature comparison of LibreOffice and MS Office. Using Main Merge and Data Pivots in LibreOffice | gsama | 28th March 2015 |
 Open Formats |A basic introduction to file formats, highlighting open and proprietary formats | gsama| 21st March 2015 |
 Email Security - PGP/OpenPGP/GPG | An Introduction to Email Security, PGP, OpenPGP and GPG. A small description of S/MIME | Hitesh | 14th March 2015 | 
-1. Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman, configurable settings and Mailing list etiquettes.    | digen | 7th March 2015
-2. Hands-on introduction to github for members to suggest changes, identify errors ( semantic, programming etc )| Goal is for members to contribute to the development of fosstr.org website | digen | 7th March 2015
+1. Hands-on demo of Mailman | fosstr.org mailing list is powered by mailman. Quick hands-on demo of how to use Mailman, configurable settings and Mailing list etiquettes.    | Swapneel | 7th March 2015
+2. Hands-on introduction to github for members to suggest changes, identify errors ( semantic, programming etc )| Goal is for members to contribute to the development of fosstr.org website | Swapneel | 7th March 2015
 Linux Boot Process| User-level understanding of the bootup process. Talk will basically cover different stages of Linux boot process. | Abhijit | 21 Feb 2015
 Shell Commands | | yogeshrm | 14 Feb 2015
 Basics of `git` and `github` | creating repo, files, changes, PRs | hrj | 7 Feb 2015 |
-Introduction to Free and Open Source Software | Licenses, Examples etc | digen | 10 Jan 2015 |
+Introduction to Free and Open Source Software | Licenses, Examples etc | Swapneel | 10 Jan 2015 |
