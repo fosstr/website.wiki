@@ -3,7 +3,7 @@
 Title | Details | Speaker | Date
 ------|---------|---------|-----
 Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | digen | 25th April 2015. 
-An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh | 18th April 2015
+
 
 
 
@@ -30,6 +30,7 @@ ledger | Double-entry accounting system with a command-line reporting interface 
 
 Title | Details | Speaker | Date | Material |
 ------|---------|---------|------|----------|
+An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh | 18th April 2015
 Linux 101 | This is an open session on Linux, its basic concepts and a comprehensive guide on help with Installing Linux and running common tasks in Linux | Open Session | 11th April 2015
 BitCoins and Cryptocurrency| A brief to BitCoins and on how cryptocurrency works. | Hitesh | 4th April 2015 |
 LibreOffice Tools | Feature comparison of LibreOffice and MS Office. Using Main Merge and Data Pivots in LibreOffice | gsama | 28th March 2015 |
