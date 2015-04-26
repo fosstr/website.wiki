@@ -7,10 +7,10 @@ Installing and Configuring Printers in Linux | This will be a hands-on session w
 
 
 
-## Ideas
-
+## Ideas ( Submit new ideas at the end of this block ).
 Title | Details | Tentative Speaker
 ------|---------|---------|
+How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
 Wikipedia Intro | | 
@@ -23,7 +23,7 @@ OpenFlow | An open source standard for communicating between nodes in a network 
 ledger | Double-entry accounting system with a command-line reporting interface | Swapneel
 WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
 Polymer | An introduction to the Web components implementation from Google. Will cover basics of Web Components and how polymer and Web components reduces the efforts in developing from scratch. Pre-requisites : Although not a hard requirement some basic programming or scripting knowledge in any language(html, js, php, asp, jQuery etc) | anvith3 |
-How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel
+
 
 
 ## Past Topics
