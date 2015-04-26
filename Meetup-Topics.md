@@ -9,6 +9,8 @@ Installing and Configuring Printers in Linux | This will be a hands-on session w
 
 ## Ideas 
 ( Submit new ideas at the end of this block ).
+
+
 Title | Details | Tentative Speaker
 ------|---------|---------|
 How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel
