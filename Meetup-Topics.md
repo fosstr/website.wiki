@@ -8,7 +8,7 @@ Installing and Configuring Printers in Linux | This will be a hands-on session w
 
 
 ## Ideas 
-( Submit new ideas at the end of this block ).
+( Submit new ideas at the end of the block )
 
 
 Title | Details | Tentative Speaker
