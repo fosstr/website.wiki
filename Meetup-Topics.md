@@ -2,7 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel
+How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 2nd May 2015
 
 
 
