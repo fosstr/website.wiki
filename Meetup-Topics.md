@@ -8,7 +8,7 @@ How does the Internet work | This will an intriguing and enlightening talk( I ho
 
 
 ## Ideas 
-( Submit new ideas at the end of the block )
+( Submit new ideas at the end of the block. Aligning with the objectives of fosstr.org, kindly make sure the topics are about Open Source or contain an Open Source element to it - Swapneel )
 
 
 Title | Details | Tentative Speaker
