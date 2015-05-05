@@ -2,7 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 2nd May 2015
+
 
 
 
@@ -32,6 +32,7 @@ Polymer | An introduction to the Web components implementation from Google. Will
 
 Title | Details | Speaker | Date | Material |
 ------|---------|---------|------|----------|
+How does the Internet work | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 2nd May 2015
 Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | Swapneel | 25th April 2015. 
 An introduction to Hadoop and MapReduce | A basic introduction to the open source implementation of GFS and the MapReduce paradigm of programming | Hitesh | 18th April 2015
 Linux 101 | This is an open session on Linux, its basic concepts and a comprehensive guide on help with Installing Linux and running common tasks in Linux | Open Session | 11th April 2015
