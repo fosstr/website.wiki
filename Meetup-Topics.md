@@ -25,7 +25,7 @@ OpenFlow | An open source standard for communicating between nodes in a network 
 ledger | Double-entry accounting system with a command-line reporting interface | Swapneel
 WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
 Polymer | An introduction to the Web components implementation from Google. Will cover basics of Web Components and how polymer and Web components reduces the efforts in developing from scratch. Pre-requisites : Although not a hard requirement some basic programming or scripting knowledge in any language(html, js, php, asp, jQuery etc) | anvith3 |
-
+Django | Introduction to the Web framework for perfectionists with deadlines. Django is the most popular Python framework. This talk will introduce the audience to the basic primitives in Django and help build a sample application | Hitesh |
 
 
 ## Past Topics
