@@ -15,7 +15,6 @@ Title | Details | Tentative Speaker
 ------|---------|---------|
 Net Neutrality | | |
 OpenStreetMaps Intro | | 
-Wikipedia Intro | | 
 Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | Swapneel  
 Security and Consistency in `git` | Checksums and immutability | hrj 
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
@@ -25,13 +24,16 @@ OpenFlow | An open source standard for communicating between nodes in a network 
 ledger | Double-entry accounting system with a command-line reporting interface | Swapneel
 WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
 Polymer | An introduction to the Web components implementation from Google. Will cover basics of Web Components and how polymer and Web components reduces the efforts in developing from scratch. Pre-requisites : Although not a hard requirement some basic programming or scripting knowledge in any language(html, js, php, asp, jQuery etc) | anvith3 |
-Django | Introduction to the Web framework for perfectionists with deadlines. Django is the most popular Python framework. This talk will introduce the audience to the basic primitives in Django and help build a sample application | Hitesh |
+Python | Introduction to programming in Python | Swapneel 
+
 
 
 ## Past Topics
 
 Title | Details | Speaker | Date | Material |
 ------|---------|---------|------|----------|
+Django | Introduction to the Web framework for perfectionists with deadlines. Django is the most popular Python framework. This talk will introduce the audience to the basic primitives in Django and help build a sample application | Hitesh | 23rd May 2015
+Wikipedia Intro(Part I) | Introduction to Wikipedia | Anvith | 16th May 2015
 How does the Internet work(Part II) | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 9th May 2015
 How does the Internet work(Part I) | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 2nd May 2015
 Installing and Configuring Printers in Linux | This will be a hands-on session wherein I will be demonstrating different methods of installing printers in Linux(Mint/Ubuntu/CentOS) based on the availability of printers. Prerequisites : Basic knowledge of the command line and installing of software/packages in Linux is necessary | Swapneel | 25th April 2015. 
