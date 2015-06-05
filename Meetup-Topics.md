@@ -2,7 +2,7 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-
+OpenStreetMaps Intro | Introduction to OpenStreetMaps | Gautam S | 6th May 2015
 
 
 
@@ -14,7 +14,6 @@ Title | Details | Speaker | Date
 Title | Details | Tentative Speaker
 ------|---------|---------|
 Net Neutrality | | |
-OpenStreetMaps Intro | | 
 Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | Swapneel  
 Security and Consistency in `git` | Checksums and immutability | hrj 
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
