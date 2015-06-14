@@ -2,7 +2,6 @@
 
 Title | Details | Speaker | Date
 ------|---------|---------|-----
-OpenStreetMaps Intro | Introduction to OpenStreetMaps | Gautam S | 6th May 2015
 
 
 
@@ -15,22 +14,24 @@ Title | Details | Tentative Speaker
 ------|---------|---------|
 Net Neutrality | | |
 Introduction to installing software in Linux | Hands-on session wherein different methods of installing software/packages is demonstrated. Package managers such as apt-get, yum and Compiling from source etc will be covered. Prerequisites: Basic familiarity with the command line/terminal is necessary. | Swapneel  
-Security and Consistency in `git` | Checksums and immutability | hrj 
+Security and Consistency in `git` | Checksums and immutability | hrj (Hitesh) 
 Bro IDS | The best network security monitor in the world (I am biased) | Hitesh
 Ansible | Ansible is the simplest way to automate apps and IT infrastructure. | Swapneel
 Docker | The open-source application container engine. | Swapneel
 OpenFlow | An open source standard for communicating between nodes in a network in the data plane | Hitesh
 ledger | Double-entry accounting system with a command-line reporting interface | Swapneel
-WordPress | How to use WordPress to build your own website or blog alongwith the famous 5 minute install | anvith3 |
+WordPress | How to use WordPress to build your own website or blog along with the famous 5 minute install | anvith3 |
 Polymer | An introduction to the Web components implementation from Google. Will cover basics of Web Components and how polymer and Web components reduces the efforts in developing from scratch. Pre-requisites : Although not a hard requirement some basic programming or scripting knowledge in any language(html, js, php, asp, jQuery etc) | anvith3 |
 Python | Introduction to programming in Python | Swapneel 
-
+Django Part 2 | More Django, making an app and Django administration | Hitesh Dharamdasani | (Post Python Talk)
+Android | What is the Android Open Source project and how does Android Work | Hitesh Dharamdasani |
 
 
 ## Past Topics
 
 Title | Details | Speaker | Date | Material |
 ------|---------|---------|------|----------|
+OpenStreetMaps Intro | Introduction to OpenStreetMaps | Gautam S | 6th May 2015
 Django | Introduction to the Web framework for perfectionists with deadlines. Django is the most popular Python framework. This talk will introduce the audience to the basic primitives in Django and help build a sample application | Hitesh | 23rd May 2015
 Wikipedia Intro(Part I) | Introduction to Wikipedia | Anvith | 16th May 2015
 How does the Internet work(Part II) | This will an intriguing and enlightening talk( I hope :-) ) showing how the Internet works using Open Source Software  | Swapneel | 9th May 2015
