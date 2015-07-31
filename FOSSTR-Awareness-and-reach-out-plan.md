@@ -33,6 +33,8 @@ subsequent phase
 ### Requirements:
 * Poster indicating information of event
 * Slides to be presented during the event
+* Banner of size 3x10 about fosstr, logo, website, address etc. 
+* Machines/Laptops needed for burning Linux CD's/DVD's or providing a copy of the ISO image
 
 
 ### Pointers to be mentioned during the talk
