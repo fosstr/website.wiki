@@ -2,31 +2,31 @@
 
 We will divide the number of Institutes in the city of Belgaum into 3 or 4 groups.
 
-The motivation to do the above is to have a phase wise reachout to the students
-of the insitute and also for us to have an idea of what can be improved in each
+The motivation to do the above is to have a phase wise reach-out to the students
+of the institute and also for us to have an idea of what can be improved in each
 subsequent phase
 
 
 ### List of Engineering Colleges 
-| College Name | Phase |
-|------------------|---------|
-| KLS Gogte Institute of Technology | 1 |
-| KLE College of Engineering and Technology | 1 |
-| Jain College of Engineering | 1 |
-| Maratha Mandal College of Engineering | 2 |
-| S.G.B Insitute of Technology | 2 |
-| A.M Sheikh College of Engineering | 2 |
-| Angadi Institute of Technology and Management | 3 |
+| College Name | Phase | Scheduled Date |
+|------------------|---------|------------------|
+| KLS Gogte Institute of Technology | 1 | |
+| KLE College of Engineering and Technology | 1 | |
+| Jain College of Engineering | 1 | |
+| Maratha Mandal College of Engineering | 2 | |
+| S.G.B Insitute of Technology | 2 | |
+| A.M Sheikh College of Engineering | 2 | |
+| Angadi Institute of Technology and Management | 3 | |
 
 
 ### List of BCA/MCA Colleges
-| College Name | Phase |
-|------------------|------|
-| KLE RLS College of BCA & MCA | 3 |
-| Bharatesh College of Computer Applications | 3 |
-| Bhaurao Kakatkar College | 4 |
-| Belgaum Institute of Management Studies (BIMS), Karnataka | 4 |
-| Gomatesh College of Bachelor of Computer Application | 4 |
+| College Name | Phase | Scheduled Date |
+|------------------|------|------------------|
+| KLE RLS College of BCA & MCA | 3 | |
+| Bharatesh College of Computer Applications | 3 |  |
+| Bhaurao Kakatkar College | 4 | |
+| Belgaum Institute of Management Studies (BIMS), Karnataka | 4 | |
+| Gomatesh College of Bachelor of Computer Application | 4 | |
 
 **Note: Phase assignments are not binding. Feel free to change**
 
